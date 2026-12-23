@@ -20,6 +20,8 @@ Open the notebook and run the cells in order.
 5. Draw an SVG
 6. Stop the server
 
+> **Note:** There is currently a temporary fix cell between step 1 and step 2 to work around `unknown option --prompt-cache-spread` in Strata `0.1.92` (`strata-dsv41` `0.1.91`). Remove it once Strata fixes the bug upstream.
+
 ## Models
 
 The default is `GSQ-RCO-IQ2_XXS`. To change it, edit the `MODEL` line in step 2.
